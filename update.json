@@ -1,6 +1,6 @@
 {
-  "version": "1.0.5",
-  "url": "https://github.com/Baalint-877/vyro-data/releases/download/v1.0.5/VYRO-Telepito-1.0.5.exe",
-  "notes": "Karácsonyi frissítés: hóesés, havas keretek, fényfüzér és ünnepi üdvözlés.",
-  "sha256": "9ffec18c06d505874e75e640231945802676dec87f59c22d5eaff45595edb736"
+  "version": "1.0.6",
+  "url": "https://github.com/Baalint-877/vyro-data/releases/download/v1.0.6/VYRO-Telepito-1.0.6.exe",
+  "notes": "Hangok: minden gombnak, kapcsolónak, ablaknak, értesítésnek és animációnak saját hangja van. Karácsonyi háttérzene (Jingle Bells, Carol of the Bells, Csendes éj), a beállításokban kikapcsolható.",
+  "sha256": "4accc6bd6071c87aca5a5d1a0722c24fc93aafaedbe59dc58249c74db23d2edc"
 }
