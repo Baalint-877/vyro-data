@@ -1,6 +1,6 @@
 {
-  "version": "1.0.6",
-  "url": "https://github.com/Baalint-877/vyro-data/releases/download/v1.0.6/VYRO-Telepito-1.0.6.exe",
-  "notes": "Hangok: minden gombnak, kapcsolónak, ablaknak, értesítésnek és animációnak saját hangja van. Karácsonyi háttérzene (Jingle Bells, Carol of the Bells, Csendes éj), a beállításokban kikapcsolható.",
-  "sha256": "4accc6bd6071c87aca5a5d1a0722c24fc93aafaedbe59dc58249c74db23d2edc"
+  "version": "1.0.7",
+  "url": "https://github.com/Baalint-877/vyro-data/releases/download/v1.0.7/VYRO-Telepito-1.0.7.exe",
+  "notes": "Új tálcapanel: jobb kattintásra modern, a témát követő gyorsmenü élő időzítővel, mai fókusszal, frissítés-állapottal és automatikus indítás kapcsolóval.",
+  "sha256": "f3c0d58531567831e7dab2b40a4b2a92370d44cf754431ae7b9d1a7efee30049"
 }
