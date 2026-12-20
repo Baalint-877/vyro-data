@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "url": "https://github.com/Baalint-877/vyro-data/releases/download/v1.0.3/VYRO-Telepito-1.0.3.exe",
-  "notes": "Új frissítési ablak: az új verzió megnyitáskor jól láthatóan jelenik meg az alkalmazásban, Windows-értesítés helyett.",
-  "sha256": "1962a4cd3a43ddd666f5a81b79cab437d2b9bb6768005155d518e3b6d2d414d1"
+  "version": "1.0.4",
+  "url": "https://github.com/Baalint-877/vyro-data/releases/download/v1.0.4/VYRO-Telepito-1.0.4.exe",
+  "notes": "Új: Haladási lépcsők – saját testsúlyos szintek fokról fokra, automatikus szintlépéssel.",
+  "sha256": "778568c5ec1dc89fd3f26bae59feff2b1e6ec2177fa12180c221a21843fe30da"
 }
