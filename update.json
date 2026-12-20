@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "url": "https://github.com/Baalint-877/vyro-data/releases/download/v1.0.2/VYRO-Telepito-1.0.2.exe",
-  "notes": "Javítás: a tálcán és a Start menüben mostantól a VYRO saját ikonja látszik.",
-  "sha256": "0bf70116c6703ec0c0c8c0793262028acb96f98468ff373a48c69398812f2b31"
+  "version": "1.0.3",
+  "url": "https://github.com/Baalint-877/vyro-data/releases/download/v1.0.3/VYRO-Telepito-1.0.3.exe",
+  "notes": "Új frissítési ablak: az új verzió megnyitáskor jól láthatóan jelenik meg az alkalmazásban, Windows-értesítés helyett.",
+  "sha256": "1962a4cd3a43ddd666f5a81b79cab437d2b9bb6768005155d518e3b6d2d414d1"
 }
