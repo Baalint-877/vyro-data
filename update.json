@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "url": "https://github.com/Baalint-877/vyro-data/releases/download/v1.0.1/VYRO-Telepito-1.0.1.exe",
-  "notes": "Hibajavítások",
-  "sha256": "fd138bf0b47bd2f72c820443663dfa92f22b50d1d68db3200d501bec2a6af65a"
+  "version": "1.0.2",
+  "url": "https://github.com/Baalint-877/vyro-data/releases/download/v1.0.2/VYRO-Telepito-1.0.2.exe",
+  "notes": "Javítás: a tálcán és a Start menüben mostantól a VYRO saját ikonja látszik.",
+  "sha256": "0bf70116c6703ec0c0c8c0793262028acb96f98468ff373a48c69398812f2b31"
 }
