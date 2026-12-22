@@ -1,6 +1,6 @@
 {
-  "version": "1.0.8",
-  "url": "https://github.com/Baalint-877/vyro-data/releases/download/v1.0.8/VYRO-Telepito-1.0.8.exe",
-  "notes": "Edzéslap a naptárban saját szavaiddal és kipipálás, animált gyakorlatfigurák, kb. 70 új saját testsúlyos és TRX-gyakorlat, okos kereső, újratervezett edzésterv-szerkesztő.",
-  "sha256": "3ff5b8440d5c5b29cca3f3527d60b98a5cff86a841982748ef8fc0c0797e73e1"
+  "version": "1.0.9",
+  "url": "https://github.com/Baalint-877/vyro-data/releases/download/v1.0.9/VYRO-Telepito-1.0.9.exe",
+  "notes": "Javítás: ha az adatokat egy újabb VYRO mentette, az indítóképernyő azonnal frissítést keres, vagy egy kattintással visszaállítja a legutóbbi mentést. Benne van az 1.0.8 minden újdonsága is: edzéslap a naptárban és kipipálás, animált gyakorlatfigurák, új saját testsúlyos és TRX-gyakorlatok, okos kereső, új edzésterv-szerkesztő.",
+  "sha256": "157040b4148d2b57730dfe5a7d2483cf38eed9e88d2f23052c25e211ca542298"
 }
