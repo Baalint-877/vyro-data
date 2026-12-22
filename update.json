@@ -1,6 +1,6 @@
 {
-  "version": "1.0.7",
-  "url": "https://github.com/Baalint-877/vyro-data/releases/download/v1.0.7/VYRO-Telepito-1.0.7.exe",
-  "notes": "Új tálcapanel: jobb kattintásra modern, a témát követő gyorsmenü élő időzítővel, mai fókusszal, frissítés-állapottal és automatikus indítás kapcsolóval.",
-  "sha256": "f3c0d58531567831e7dab2b40a4b2a92370d44cf754431ae7b9d1a7efee30049"
+  "version": "1.0.8",
+  "url": "https://github.com/Baalint-877/vyro-data/releases/download/v1.0.8/VYRO-Telepito-1.0.8.exe",
+  "notes": "Edzéslap a naptárban saját szavaiddal és kipipálás, animált gyakorlatfigurák, kb. 70 új saját testsúlyos és TRX-gyakorlat, okos kereső, újratervezett edzésterv-szerkesztő.",
+  "sha256": "3ff5b8440d5c5b29cca3f3527d60b98a5cff86a841982748ef8fc0c0797e73e1"
 }
