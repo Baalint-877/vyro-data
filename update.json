@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "url": "https://github.com/Baalint-877/vyro-data/releases/download/v1.1.0/VYRO-Telepito-1.1.0.exe",
-  "notes": "A VYRO mostantól tisztán edzéstervező és edzésnapló: az élő edzésrögzítés és az időzítők kikerültek. Az edzéssorozat minden kipipált edzésnappal nő; a statisztikák a naplódból készülnek.",
-  "sha256": "b02e9260796f73c90c4b364fff0aaea35f9eec21dcd37379892818ac8c491e09"
+  "version": "1.1.1",
+  "url": "https://github.com/Baalint-877/vyro-data/releases/download/v1.1.1/VYRO-Telepito-1.1.1.exe",
+  "notes": "Új Profil és jutalmak oldal: lángoló edzéssorozat 10 fokozattal és 12 feloldható profilkeret. Az edzéssorozatba csak az aznap kipipált vagy beírt edzés számít.",
+  "sha256": "a2bc5359cc9735c2cc2a6de848650a8c5070bfc5716c70676f61450e9179a080"
 }
