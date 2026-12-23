@@ -1,6 +1,6 @@
 {
-  "version": "1.1.1",
-  "url": "https://github.com/Baalint-877/vyro-data/releases/download/v1.1.1/VYRO-Telepito-1.1.1.exe",
-  "notes": "Új Profil és jutalmak oldal: lángoló edzéssorozat 10 fokozattal és 12 feloldható profilkeret. Az edzéssorozatba csak az aznap kipipált vagy beírt edzés számít.",
-  "sha256": "a2bc5359cc9735c2cc2a6de848650a8c5070bfc5716c70676f61450e9179a080"
+  "version": "1.1.2",
+  "url": "https://github.com/Baalint-877/vyro-data/releases/download/v1.1.2/VYRO-Telepito-1.1.2.exe",
+  "notes": "Két limitált ünnepi profilkeret: Téli ünnep (10 edzésnap dec. 23. és jan. 16. között) és Éjféli tűzijáték (edzés december 31-én).",
+  "sha256": "8a698b5bfb6fe933f28033e22d2551bf505f2cf9baed26411ac4f634be59c45e"
 }
