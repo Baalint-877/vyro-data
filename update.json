@@ -1,6 +1,6 @@
 {
-  "version": "1.1.4",
-  "url": "https://github.com/Baalint-877/vyro-data/releases/download/v1.1.4/VYRO-Telepito-1.1.4.exe",
-  "notes": "Teljesen megújult statisztikaközpont: összehasonlítás az előző időszakkal, trendgrafikonok mozgóátlaggal, éves edzésnaptár, automatikus megállapítások, rendszeresség-elemzés, gyakorlatonkénti fejlődés csúcsjelöléssel, izomterhelés-térkép, izomegyensúly és rekordidővonal.",
-  "sha256": "b6c62c5a37b40ba39993a86a823ff577f1cb25b8c0efc6318af31887b1c4b20c"
+  "version": "1.1.5",
+  "url": "https://github.com/Baalint-877/vyro-data/releases/download/v1.1.5/VYRO-Telepito-1.1.5.exe",
+  "notes": "Célok (haladás, tempó, várható elérés, javasolt célok), Eszköztár (pihenő- és intervallumidőzítő, stopper, 1RM- és RPE-táblázat, tárcsakalkulátor, bemelegítés), Mai célok és pihenőidőzítő az edzéslapon, Céljaid az Áttekintésben, időzítő a felső sávban.",
+  "sha256": "561a1354adac1e1b974455f2fd0d3903cbd92a66ab8ecf56702a40dc3f0f5fe8"
 }
