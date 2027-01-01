@@ -1,6 +1,6 @@
 {
-  "version": "1.1.6",
-  "url": "https://github.com/Baalint-877/vyro-data/releases/download/v1.1.6/VYRO-Telepito-1.1.6.exe",
-  "notes": "Letisztult, egységes új megjelenés a karácsonyi díszítés helyett. Új: Terhelés fül, Évösszegző, Kitüntetések, átalakítható Áttekintés, megújult Test és regeneráció. Minden adatod megmarad, a frissítés előtt automatikus pillanatkép készül.",
-  "sha256": "eccd4d0860eacb28edbaad6c61b1cf71b164d31e627a2001f786ae1f95a8d28d"
+  "version": "1.1.7",
+  "url": "https://github.com/Baalint-877/vyro-data/releases/download/v1.1.7/VYRO-Telepito-1.1.7.exe",
+  "notes": "Javítás: a „Telepítés és újraindítás” után mindig az új verzió indul el, a frissítési ablak nem jön vissza újra. A Start menü parancsikonja és az automatikus indítás is a telepített VYRO-ra mutat. Az adataid változatlanul megmaradnak.",
+  "sha256": "90889386ea80e66bcd9eb76e764f017b3688d1f907aa7125c61be8a2ba52feba"
 }
