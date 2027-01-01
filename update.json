@@ -1,6 +1,6 @@
 {
-  "version": "1.1.5",
-  "url": "https://github.com/Baalint-877/vyro-data/releases/download/v1.1.5/VYRO-Telepito-1.1.5.exe",
-  "notes": "Célok (haladás, tempó, várható elérés, javasolt célok), Eszköztár (pihenő- és intervallumidőzítő, stopper, 1RM- és RPE-táblázat, tárcsakalkulátor, bemelegítés), Mai célok és pihenőidőzítő az edzéslapon, Céljaid az Áttekintésben, időzítő a felső sávban.",
-  "sha256": "561a1354adac1e1b974455f2fd0d3903cbd92a66ab8ecf56702a40dc3f0f5fe8"
+  "version": "1.1.6",
+  "url": "https://github.com/Baalint-877/vyro-data/releases/download/v1.1.6/VYRO-Telepito-1.1.6.exe",
+  "notes": "Letisztult, egységes új megjelenés a karácsonyi díszítés helyett. Új: Terhelés fül, Évösszegző, Kitüntetések, átalakítható Áttekintés, megújult Test és regeneráció. Minden adatod megmarad, a frissítés előtt automatikus pillanatkép készül.",
+  "sha256": "eccd4d0860eacb28edbaad6c61b1cf71b164d31e627a2001f786ae1f95a8d28d"
 }
